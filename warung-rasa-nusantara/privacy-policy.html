@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kebijakan Privasi / Privacy Policy — Warung Rasa Nusantara</title>
+  <style>
+    :root {
+      --bg: #FFF8EC;
+      --card: #FFFFFF;
+      --ink: #2E1D12;
+      --muted: #6B5344;
+      --accent: #D95B26;
+      --teal: #1D7A6E;
+      --border: #E8D5BC;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.7;
+      padding: 28px 16px;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px;
+      box-shadow: 0 10px 30px rgba(46, 29, 18, 0.06);
+    }
+    h1 { margin: 0 0 6px; color: var(--accent); font-size: 1.85rem; }
+    h2 { margin-top: 28px; color: var(--teal); font-size: 1.25rem; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    h3 { margin-top: 18px; font-size: 1.05rem; }
+    .meta { color: var(--muted); font-size: 0.92rem; margin-bottom: 20px; }
+    .notice {
+      background: #FFF6E8;
+      border-left: 4px solid var(--accent);
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin: 16px 0;
+      font-size: 0.94rem;
+    }
+    a { color: var(--teal); }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    hr { border: 0; border-top: 2px dashed var(--border); margin: 36px 0; }
+    .nav { margin-bottom: 20px; font-size: 0.92rem; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="nav">
+      <a href="./index.html">&larr; Beranda</a> &nbsp;|&nbsp;
+      <a href="#english">English Version</a> &nbsp;|&nbsp;
+      <a href="./account-deletion.html">Hapus Akun / Account Deletion</a>
+    </div>
+
+    <h1>Kebijakan Privasi — Warung Rasa Nusantara</h1>
+    <p class="meta">
+      <strong>Aplikasi:</strong> Warung Rasa Nusantara (<code>id.warungrasa.nusantara</code>)<br />
+      <strong>Terakhir diperbarui:</strong> 18 Desember 2026<br />
+      <strong>Kontak Developer:</strong> <a href="https://nafwork.space/" target="_blank" rel="noopener">https://nafwork.space/</a>
+    </p>
+
+    <h2>1. Informasi yang Kami Kumpulkan</h2>
+    <p>Warung Rasa Nusantara dapat dimainkan secara offline menggunakan penyimpanan lokal di perangkatmu. Jika kamu terhubung ke internet dan menggunakan fitur Cloud Save, fitur sosial Warung Teman, atau menonton iklan Rewarded opsional, data berikut dapat diproses:</p>
+    <ul>
+      <li><strong>Informasi Akun (Opsional — Google Sign-In &amp; Firebase Authentication):</strong> Alamat email Google, nama tampilan (<em>display name</em>), dan ID pengguna unik (Firebase UID). Saat bermain tanpa login Google, sistem dapat membuat sesi tamu anonim (Anonymous Auth) untuk cadangan Cloud Save sementara.</li>
+      <li><strong>Data Progres Game &amp; Profil Warung (Cloud Firestore):</strong> Data penyimpanan game (koin, level chef, dekorasi, resep, pencapaian), <code>@nickname</code> unik yang kamu pilih, tampilan publik warung untuk kunjungan teman, permintaan pertemanan, dan kode referal.</li>
+      <li><strong>Data Iklan &amp; Diagnostik (Google AdMob &amp; Google UMP):</strong> Advertising ID / ID perangkat, interaksi iklan, serta log diagnostik/crash yang dikumpulkan oleh Google Mobile Ads SDK untuk menayangkan iklan Rewarded opsional dan mencegah penipuan iklan. Untuk pengguna di wilayah EEA/UK, aplikasi menampilkan formulir persetujuan Google User Messaging Platform (UMP).</li>
+    </ul>
+
+    <h2>2. Tujuan Penggunaan Data</h2>
+    <ul>
+      <li>Menyimpan dan memulihkan progres permainan antar perangkat melalui Cloud Save.</li>
+      <li>Menjalankan fitur kunjungan Warung Teman (<code>@nickname</code>), permintaan pertemanan, dan hadiah kode referal.</li>
+      <li>Menayangkan iklan Rewarded opsional untuk memberikan hadiah dalam game (seperti Koin atau buka item) secara gratis.</li>
+      <li>Menjaga keamanan layanan, stabilitas aplikasi, dan mencegah penyalahgunaan sistem referal.</li>
+    </ul>
+
+    <h2>3. Layanan Pihak Ketiga</h2>
+    <p>Aplikasi ini menggunakan layanan pihak ketiga tepercaya yang memiliki kebijakan privasi masing-masing:</p>
+    <ul>
+      <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
+      <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy &amp; Security (Authentication &amp; Cloud Firestore)</a></li>
+      <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">Google AdMob &amp; Google Mobile Ads SDK</a></li>
+    </ul>
+
+    <h2>4. Keamanan &amp; Penyimpanan Data</h2>
+    <p>Seluruh komunikasi data antara aplikasi dan server Firebase/Google dienkripsi saat transit menggunakan protokol HTTPS/TLS. Akses ke data penyimpanan pribadi (<code>users/{uid}</code>) dibatasi hanya untuk pemilik akun yang terautentikasi melalui aturan keamanan Cloud Firestore.</p>
+
+    <h2>5. Target Usia &amp; Privasi Anak</h2>
+    <p>Warung Rasa Nusantara ditujukan untuk audiens umum berusia <strong>13 tahun ke atas</strong> dan tidak secara sengaja mengumpulkan informasi pribadi dari anak-anak di bawah usia 13 tahun (atau usia persetujuan digital yang berlaku di yurisdiksimu). Jika kamu adalah orang tua/wali dan meyakini anakmu telah memberikan data pribadi tanpa izin, hubungi kami agar kami dapat segera menghapus data tersebut.</p>
+
+    <h2>6. Hak Pengguna &amp; Penghapusan Akun</h2>
+    <p>Kamu dapat keluar dari akun Google kapan saja melalui menu <strong>Akun Google &amp; Cloud Save</strong> di dalam game, serta dapat menghapus akun dan seluruh data terkait secara permanen langsung dari dalam game atau melalui halaman <a href="./account-deletion.html">Penghapusan Akun &amp; Data</a>.</p>
+
+    <h2>7. Perubahan Kebijakan Privasi</h2>
+    <p>Kebijakan ini dapat diperbarui sewaktu-waktu menyesuaikan perkembangan fitur game atau regulasi. Perubahan akan ditampilkan di halaman ini disertai tanggal pembaruan terbaru.</p>
+
+    <hr id="english" />
+
+    <h1>Privacy Policy — Warung Rasa Nusantara</h1>
+    <p class="meta">
+      <strong>App:</strong> Warung Rasa Nusantara (<code>id.warungrasa.nusantara</code>)<br />
+      <strong>Last updated:</strong> December 18, 2026<br />
+      <strong>Developer Contact:</strong> <a href="https://nafwork.space/" target="_blank" rel="noopener">https://nafwork.space/</a>
+    </p>
+
+    <h2>1. Information We Collect</h2>
+    <p>Warung Rasa Nusantara works offline-first using local device storage. When you go online to use Cloud Save, Friend Warung visits, referral codes, or optional Rewarded Ads, the following data may be processed:</p>
+    <ul>
+      <li><strong>Account Information (Optional — Google Sign-In &amp; Firebase Authentication):</strong> Email address, display name, and unique Firebase User ID (UID). Players who do not link Google may use an anonymous Firebase session for temporary cloud backup.</li>
+      <li><strong>Gameplay &amp; Social Profile Data (Cloud Firestore):</strong> Cloud save progress (coins, chef level, decorations, recipes, achievements), your chosen unique <code>@nickname</code>, public Warung snapshot for friend visits, friend requests, and referral codes.</li>
+      <li><strong>Advertising &amp; Diagnostics (Google AdMob &amp; Google UMP):</strong> Device/Advertising IDs, ad interaction metrics, and crash/diagnostic data collected by Google Mobile Ads SDK to serve optional Rewarded Ads and prevent ad fraud. Users in EEA/UK regions are presented with Google UMP consent controls.</li>
+    </ul>
+
+    <h2>2. How We Use Information</h2>
+    <ul>
+      <li>Sync and restore your Warung game progress across devices.</li>
+      <li>Enable asynchronous Friend Warung visits, friend requests, and referral rewards.</li>
+      <li>Serve optional Rewarded video ads that unlock in-game rewards for free.</li>
+      <li>Maintain app stability, security, and referral anti-abuse protection.</li>
+    </ul>
+
+    <h2>3. Data Security &amp; Encryption</h2>
+    <p>All data transmitted between the app and Google/Firebase servers is encrypted in transit via HTTPS/TLS. Private save documents are restricted exclusively to the authenticated account owner via Firestore Security Rules.</p>
+
+    <h2>4. Age Requirement &amp; Children's Privacy</h2>
+    <p>Warung Rasa Nusantara is intended for a general audience aged <strong>13 and older</strong>. We do not knowingly collect personal information from children under 13. If you believe a child has provided personal data to us, please contact us for prompt deletion.</p>
+
+    <h2>5. Account &amp; Data Deletion</h2>
+    <p>You may permanently delete your account and associated cloud/local data directly inside the app (<strong>Account &amp; Cloud Save &rarr; Delete Account &amp; Cloud Data</strong>) or by following the instructions on our <a href="./account-deletion.html">Account &amp; Data Deletion page</a>.</p>
+
+    <h2>6. Contact Us</h2>
+    <p>For privacy questions or data deletion inquiries, contact us via <a href="https://nafwork.space/" target="_blank" rel="noopener">https://nafwork.space/</a>.</p>
+  </main>
+</body>
+</html>
